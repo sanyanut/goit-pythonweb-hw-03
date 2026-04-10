@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    container_name: web-app
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./storage:/app/storage
+    restart: unless-stopped
